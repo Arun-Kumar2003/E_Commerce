@@ -1,0 +1,148 @@
+/* Full page layout */
+.add-products {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2f7, #d9e4f5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card container */
+.formbox {
+  width: 100%;
+  max-width: 500px;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* Form layout */
+.formbox form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Input fields */
+.formbox input {
+  width: 100%;
+  padding: 13px 15px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+/* Select field */
+.formbox select {
+  width: 100%;
+  padding: 13px 15px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  font-size: 14px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+/* Focus effect */
+.formbox input:focus,
+.formbox select:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.15);
+}
+
+/* Submit button */
+.formbox button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #4a90e2, #357abd);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+/* Button hover */
+.formbox button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(53, 122, 189, 0.3);
+}
+
+/* Button click */
+.formbox button:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+  .formbox {
+    max-width: 420px;
+    padding: 30px;
+  }
+
+  .formbox input,
+  .formbox select {
+    font-size: 13px;
+    padding: 12px;
+  }
+
+  .formbox button {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .add-products {
+    padding: 15px;
+    align-items: flex-start;
+    padding-top: 40px;
+  }
+
+  .formbox {
+    max-width: 100%;
+    padding: 22px;
+    border-radius: 10px;
+  }
+
+  .formbox form {
+    gap: 14px;
+  }
+
+  .formbox input,
+  .formbox select {
+    font-size: 13px;
+    padding: 11px;
+  }
+
+  .formbox button {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 320px) {
+  .formbox {
+    padding: 18px;
+  }
+
+  .formbox input,
+  .formbox select {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .formbox button {
+    font-size: 13px;
+  }
+}

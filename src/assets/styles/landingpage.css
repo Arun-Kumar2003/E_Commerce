@@ -1,0 +1,172 @@
+.landingpage {
+  height: 100vh;
+  width: 100%;
+  background: whitesmoke;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("../images/landing.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+.landingpage .container {
+  margin-left: 45%;
+  height: 70vh;
+  width: 45%;
+  border: solid 1px black;
+  background: grey;
+}
+
+.landingpage .container .head {
+  background: bisque;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 7vh;
+}
+
+.landingpage .container .head h2 {
+  width: 30%;
+}
+
+.landingpage .container .head .btn {
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  border: solid 1px black;
+  width: 20%;
+  height: 70%;
+  overflow: hidden;
+  border-radius: 10vh;
+}
+
+.landingpage .container .head .btn button {
+  height: 100%;
+  width: 50%;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.5s ease;
+}
+
+.landingpage .container .head .btn .right {
+  transform: translateX(100%);
+}
+
+.landingpage .formbox {
+  border: solid 1px black;
+  width: 70%;
+  margin: 10% 15%;
+  padding: 1rem;
+  background: white;
+}
+
+.landingpage .formbox form {
+  margin-top: 10%;
+}
+
+.landingpage .formbox form input {
+  margin: 10px 70px;
+  display: block;
+  padding: 10px;
+  width: 70%;
+  text-align: center;
+  height: 80%;
+}
+
+.landingpage .formbox form button {
+  display: block;
+  margin: auto;
+  padding: 1vh;
+  cursor: pointer;
+}
+
+.landingpage .formbox form a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.landingpage .formbox form .password-field {
+  position: relative;
+}
+
+.landingpage .formbox form .password-field input {
+  padding-right: 40px;
+}
+
+.landingpage .formbox form .password-field .icon {
+  position: absolute;
+  right: 75px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .landingpage .container {
+    margin-left: 25%;
+    width: 55%;
+  }
+}
+
+@media (max-width: 768px) {
+  .landingpage .container {
+    margin-left: 10%;
+    width: 80%;
+    height: auto;
+  }
+
+  .landingpage .formbox {
+    width: 85%;
+    margin: 8% auto;
+  }
+
+  .landingpage .formbox form input {
+    width: 80%;
+    margin: 10px auto;
+  }
+
+  .landingpage .formbox form .password-field .icon {
+    right: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .landingpage {
+    align-items: flex-start;
+    padding-top: 40px;
+  }
+
+  .landingpage .container {
+    width: 95%;
+    margin-left: 0;
+  }
+
+  .landingpage .container .head {
+    flex-direction: column;
+    gap: 10px;
+    height: auto;
+    padding: 10px;
+  }
+
+  .landingpage .container .head h2 {
+    width: auto;
+    font-size: 18px;
+  }
+
+  .landingpage .container .head .btn {
+    width: 120px;
+    height: 35px;
+  }
+
+  .landingpage .formbox {
+    width: 90%;
+  }
+
+  .landingpage .formbox form input {
+    width: 90%;
+  }
+
+  .landingpage .formbox form .password-field .icon {
+    right: 25px;
+  }
+}

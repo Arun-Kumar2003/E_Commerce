@@ -1,0 +1,152 @@
+.cart-items {
+  width: 100%;
+  min-height: 100vh;
+  background: #f5f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+.cart-table {
+  width: 90%;
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+}
+
+.cart-table table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.cart-table thead {
+  background: #111827;
+  color: white;
+}
+
+.cart-table th {
+  padding: 14px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.cart-table td {
+  padding: 16px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-table tbody tr:hover {
+  background: #f9fafc;
+}
+
+.cart-table img {
+  border-radius: 8px;
+  width: 60px;
+}
+
+.cart-table button {
+  border: none;
+  padding: 6px 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.cart-table td button {
+  background: #e5e7eb;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.cart-table td button:hover {
+  background: #d1d5db;
+}
+
+.buy-btn {
+  background: #2563eb;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.buy-btn:hover {
+  background: #1e40af;
+}
+
+.grand-total {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: right;
+}
+
+@media (max-width: 1024px) {
+  .cart-table {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .cart-table th {
+    font-size: 15px;
+  }
+
+  .cart-table td {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cart-items {
+    padding: 30px 10px;
+  }
+
+  .cart-table {
+    padding: 15px;
+  }
+
+  .cart-table th,
+  .cart-table td {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .cart-table img {
+    width: 50px;
+  }
+
+  .buy-btn {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cart-table {
+    padding: 12px;
+  }
+
+  .cart-table table {
+    min-width: 600px;
+  }
+
+  .cart-table th,
+  .cart-table td {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .buy-btn {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+
+  .grand-total {
+    font-size: 16px;
+  }
+}
